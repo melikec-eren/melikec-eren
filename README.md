@@ -20,6 +20,8 @@ This account is where I take one small question, point it at open data, and then
 
 ### How I work
 
+**[mitoscore](https://github.com/melikec-eren/mitoscore)** The code underneath all five, pulled out into a small package with twenty-five tests: competitive gene-set scores, a null that keeps the correlation between genes instead of pretending genes are independent, and a power calculation meant to be run before a threshold is written down rather than after it fails. Each piece is there because it caught something I had got wrong, and the test I care about most plants a shared factor across a gene set and checks that the null widens in response.
+
 Write the test down before looking, particularly when the first answer is the one I was hoping for. Compare like with like, paired gene by gene. Treat anything that appears in one dataset only as a hypothesis wearing a result's clothes. Keep a section in every repository for what I got wrong, which is usually the part worth reading and always the part that took longest.
 
 Open questions from these analyses are tracked on a [public board](https://github.com/users/melikec-eren/projects/1).
