@@ -1,4 +1,4 @@
-## Melike Cansel Eren
+## Melike Eren
 
 Neuroscience researcher and physiotherapist. Most of my questions start in the clinic and
 end up, several weeks later, inside a public dataset that did not ask to be involved.
