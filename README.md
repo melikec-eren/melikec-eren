@@ -1,6 +1,6 @@
 ## Melike Eren
 
-Neuroscience researcher and physiotherapist. Most of my questions start in the clinic and end up, several weeks later, inside a public dataset that did not ask to be involved.
+Neuroscience researcher and physiotherapist. Most of my questions start in the clinic and end up, several weeks later, inside a public dataset that did not ask to be involved. 
 
 What I keep returning to: microglia and the way they run their mitochondria, biological rhythms and what timing does to immunity, the glymphatic system and how the brain takes out the rubbish while we sleep, the blood brain barrier and the cells that hold it shut, exercise physiology, and neuroanatomy, which I read for pleasure and have stopped apologising for.
 
