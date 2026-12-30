@@ -4,7 +4,7 @@ Neuroscience researcher and physiotherapist. Most of my questions start in the c
 
 What I keep returning to: microglia and the way they run their mitochondria, biological rhythms and what timing does to immunity, the glymphatic system and how the brain takes out the rubbish while we sleep, the blood brain barrier and the cells that hold it shut, exercise physiology, and neuroanatomy, which I read for pleasure and have stopped apologising for.
 
-This account is where I take one small question, point it at open data, and then spend most of my time trying to break whatever answer comes out. So far I have broken rather more of my own hypotheses than anyone else's, which I am assured is the point. The analyses are mine, the datasets belong to everyone, and the mistakes stay in writing instead of quietly disappearing overnight.
+This account is where I take one small question, point it at open data, and then spend most of my time trying to break whatever answer comes out. Some of them survived that treatment and some did not, and both outcomes are written up at the same length. The analyses are mine, the datasets belong to everyone, and the mistakes stay in writing instead of quietly disappearing overnight.
 
 ### What is here
 
