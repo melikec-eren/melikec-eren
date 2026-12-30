@@ -49,6 +49,8 @@ one dataset only as a hypothesis wearing a result's clothes. Keep a section in e
 repository for what I got wrong, which is usually the part worth reading and always the
 part that took longest.
 
+Open questions from these analyses are tracked on a [public board](https://github.com/users/melikec-eren/projects/1).
+
 ### Elsewhere
 
 [ORCID](https://orcid.org/0000-0001-8629-6145) · [Bluesky](https://bsky.app/profile/neurowithmelike.bsky.social)
