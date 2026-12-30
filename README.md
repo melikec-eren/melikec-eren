@@ -16,6 +16,8 @@ This account is where I take one small question, point it at open data, and then
 
 **[human-brain-mito-rhythms](https://github.com/melikec-eren/human-brain-mito-rhythms)** Do mitochondrial genes cycle over the day in the human cortex? Not in a way this design can show. The pre-specified prediction failed, and the gene-level signal that looked convincing, 96 rhythmic genes where 44 were expected and their peaks clustered in the evening, did not survive a permutation null that keeps the correlation between genes. The clock genes sail through that same null, so the negative is a real one rather than a blunt instrument.
 
+**[barrier-and-glymphatic](https://github.com/melikec-eren/barrier-and-glymphatic)** Is holding the blood-brain barrier shut expensive? In brain endothelium the answer looked like yes, until taking the barrier score apart showed it resting on Mfsd2a alone, with the tight junctions contributing nothing. It is absent in lung and fails to replicate in a second cortex. The glymphatic half went the other way: Aqp4-high astrocytes really do carry more mitochondria, but a fifty-gene module of plain astrocyte identity explains all of it and leaves Aqp4 at zero. Two of my own pre-specifications in this repository set their thresholds against the wrong null, which is written up where I made it rather than quietly fixed.
+
 ### How I work
 
 Write the test down before looking, particularly when the first answer is the one I was hoping for. Compare like with like, paired gene by gene. Treat anything that appears in one dataset only as a hypothesis wearing a result's clothes. Keep a section in every repository for what I got wrong, which is usually the part worth reading and always the part that took longest.
